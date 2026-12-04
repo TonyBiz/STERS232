@@ -22,15 +22,7 @@ Data Bits	8
 Parity	None
 Stop Bits	1
 Cómo publicar en GitHub Pages
-Crea un repositorio en GitHub (ejemplo: magellan-reset).
-Sube los archivos index.html y este README.md.
-Ve a Settings → Pages.
-En Source selecciona la rama main (o master) y la carpeta / (root).
-Guarda. En 1-2 minutos tendrás una URL tipo:
-https://TU_USUARIO.github.io/magellan-reset/
-Uso
-Abre la URL en Chrome o Edge.
-Configura Baud / Data Bits / Parity / Stop Bits.
+
 Pulsa Conectar puerto y selecciona el COM del Magellan.
 Usa el botón REINICIAR ESCÁNER o los demás comandos.
 Nota
